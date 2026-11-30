@@ -16,6 +16,14 @@ Apply the cycle adaptively. Simple tasks should remain simple; multi-step work s
 
 Example: `Use ThinkingCNX to diagnose this problem, fix what you can, and verify the result.`
 
+## Optional companion: ThinkingAR
+
+[ThinkingAR](https://github.com/funggier/ThinkingAR) is an independent Adaptive Reasoning skill. ThinkingAR selects and revises investigation depth (L0 Quick, L1 Focused, L2 Deep, L3 Critical), while ThinkingCNX retains ownership of the goal, implementation, evidence, verification and completion.
+
+To use both, activate both skills in a compatible host and ask: `Use ThinkingAR with ThinkingCNX to adapt the reasoning depth, solve this problem, and verify the outcome.`
+
+The pairing is instructional, not an automatic tool/API bridge. Neither skill is required to run the other. See [ThinkingAR interoperability guidance](https://github.com/funggier/ThinkingAR/blob/main/skills/thinkingar/references/interop-thinkingcnx.md).
+
 ## Contents
 
 | Path | Purpose |
