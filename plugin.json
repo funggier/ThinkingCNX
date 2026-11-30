@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "funggier"
+  },
+  "description": "CogentNexus nine-stage evidence-driven reasoning and verified goal execution for ChatGPT and AI agents.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "defaultPrompt": "Use ThinkingCNX to understand my goal, gather evidence, act on the available information and verify the result.",
+        "developerName": "funggier",
+        "displayName": "ThinkingCNX",
+        "longDescription": "Apply the CogentNexus nine-stage thinking cycle to investigate complex problems, act using authorized tools, verify concrete outcomes, and recover from failures.",
+        "shortDescription": "Reason, act, verify"
+      }
+    }
+  },
+  "keywords": [
+    "reasoning",
+    "problem-solving",
+    "verification",
+    "agent-skills",
+    "CogentNexus"
+  ],
+  "license": "MIT",
+  "name": "thinkingcnx",
+  "repository": "https://github.com/funggier/ThinkingCNX",
+  "version": "1.0.0"
+}

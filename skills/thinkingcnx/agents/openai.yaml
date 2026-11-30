@@ -1,0 +1,4 @@
+interface:
+  display_name: "ThinkingCNX"
+  short_description: "Evidence-driven thinking, action, and verification"
+  default_prompt: "Use ThinkingCNX: apply the CogentNexus Goal → Understanding → Knowledge → Self → Capability → Confidence → Plan → Action → Reflection method to accomplish and verify this task."
